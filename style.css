@@ -1,0 +1,117 @@
+:root{
+--Black: hsl(212, 21%, 14%);
+--Grey: hsl(228, 12%, 48%);
+--Cream: hsl(30, 38%, 92%);
+--White: hsl(0, 0%, 100%);
+--Green-500: hsl(158, 36%, 37%);
+--Green-700: hsl(158, 42%, 18%);
+}
+*{
+    margin:0;
+}
+body{
+    background-color:var(--Cream);
+    width:100vw;
+    height:100dvh;
+    margin:0;
+    align-content:center;
+}
+.card{
+    aspect-ratio: 2/1.5;
+    width:40%;
+    /* min-width:calc(375rem / 16); */
+    display:flex;
+    margin:0rem auto;
+    background-color:var(--White);
+    min-width:600px;
+    border-radius:1rem;
+    overflow:hidden;
+}
+.sec-head{
+    text-transform:uppercase;
+    letter-spacing:0.25rem;
+    font-weight:500;
+    font-size:small;
+}
+picture{
+    width:50%;
+    flex-shrink:0;
+}
+.main-img{
+    width:100%;
+}
+.para{
+    font-size:calc(1rem - 2px);
+    font-weight:500;
+}
+.curly{
+    font-family:"Fraunces";
+}
+.straight{
+    font-family:"Montserrat";
+}
+.text{
+    color:var(--Grey);
+}
+.price{
+    display:inline-block;
+    color:var(--Green-500);
+}
+.cut-price{
+    display:inline-block;
+    margin-left:1rem;
+    text-decoration:line-through;
+}
+.price-bar{
+    display:flex;
+    align-items:center;
+}
+.box{
+    padding:2rem;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    flex-grow:1;
+
+}
+.pri-head{
+    /* margin:1rem 0rem; */
+    color:var(--Black);
+}
+button{
+    display:block;
+    background-color:var(--Green-500);
+    height:3rem;
+    color:var(--White);
+    font-weight:700;
+    border-radius:0.5rem;
+    border-style:none;
+}
+button:hover{
+    background-color:var(--Green-700);
+    cursor:pointer;
+}
+.cart{
+    height:1.5rem;
+    vertical-align:middle;
+}
+@media (width<=700px){
+    body{
+        height:auto;
+        min-height:100dvh;
+    }
+    .card{
+        flex-direction:column;
+        width:80%;
+        aspect-ratio:1/2;
+        min-width:350px;
+        margin:20% auto;
+    }
+    picture{
+        width:100%;
+        height:50%;
+    }
+    img{
+        height:100%;
+    }
+}
